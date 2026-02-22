@@ -33,11 +33,11 @@ services:
       - key: NEWS_API_URL
         value: https://newsapi.org/v2/everything
 
-  - type: static
-    name: ai-trading-frontend
+staticSites:
+  - name: ai-trading-frontend
     rootDir: frontend
     buildCommand: npm ci && npm run build
-    staticPublishPath: dist
+    publishPath: dist
     pullRequestPreviewsEnabled: false
     routes:
       - type: rewrite
