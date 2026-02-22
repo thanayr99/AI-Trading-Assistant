@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+ta
+scikit-learn
+requests
+websocket-client
+transformers
+yfinance
